@@ -1,0 +1,26 @@
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+
+# Ignore the entire PAN corpus data folder
+backend/data/
+
+*.pyc
+
+# Frontend node environment
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+
+# Large Data & Log Files
+# Ignore specific large files in the backend app folder
+backend/app/*.bin
+backend/app/*.json
+
+# Ignore other large files
+*.docx
+*.pptx
+
+# OS files
+.DS_Store
